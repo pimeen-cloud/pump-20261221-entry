@@ -1,7 +1,8 @@
-# Pump.fun 6H Paper Sprint bot
+[![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a/pimeen-cloud/pump-20261221-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a/pimeen-cloud/pump-20261221-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--bryanphan--pump--fun--6h--paper--sprint--dec--21--e01d521a-blue)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
-[![repo](https://img.shields.io/badge/github-pimeen--cloud%2Fpump--20261221--entry-black)](https://github.com/pimeen-cloud/pump-20261221-entry)
+# Pump.fun 6H Paper Sprint bot
 
 Competition: `u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a`
 Repository: `pimeen-cloud/pump-20261221-entry`

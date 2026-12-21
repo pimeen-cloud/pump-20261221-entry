@@ -1,5 +1,9 @@
 """Selective momentum paper trader for the pump.fun bonding-curve replay.
 
+Risk posture: full-size trades only on liquid, broadly bought coins;
+tiny filler trades exist solely to satisfy the round-trip guardrail.
+
+
 Idea in one line: only buy coins that are already liquid enough for the
 order-size cap to matter, are rising on broad net buying (many distinct
 buyers, not one wallet), and get out fast on a fixed take-profit, a tight
